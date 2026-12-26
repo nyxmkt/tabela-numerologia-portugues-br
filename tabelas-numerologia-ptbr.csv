@@ -1,0 +1,23 @@
+sistema,valor,letras_ou_regra
+pitagorica,1,"A, J, S"
+pitagorica,2,"B, K, T"
+pitagorica,3,"C, L, U"
+pitagorica,4,"D, M, V"
+pitagorica,5,"E, N, W"
+pitagorica,6,"F, O, X"
+pitagorica,7,"G, P, Y"
+pitagorica,8,"H, Q, Z"
+pitagorica,9,"I, R"
+cabalistica,1,"A, I, Q, J, Y"
+cabalistica,2,"B, K, R"
+cabalistica,3,"C, G, L, S"
+cabalistica,4,"D, M, T"
+cabalistica,5,"E, H, N"
+cabalistica,6,"U, V, W, X, Ç"
+cabalistica,7,"O, Z"
+cabalistica,8,"F, P"
+modificador_cabalistico,+2 ao valor da letra,"Acento agudo (á, é, í, ó, ú) — Ex.: á (1+2 = 3)"
+modificador_cabalistico,+3 ao valor da letra,"Til (ã, õ) — Ex.: ã (1+3 = 4)"
+modificador_cabalistico,+7 ao valor da letra,"Acento circunflexo (â, ê, ô) — Ex.: ê (5+7 = 12 → 3)"
+modificador_cabalistico,×2 no valor da letra,Crase (à) — Ex.: à (1×2 = 2)
+modificador_cabalistico,Regra específica por linha (Ç = 6 na tabela padrão),Trema / apóstrofo / cedilha — Redução final teosófica preservando 11 e 22

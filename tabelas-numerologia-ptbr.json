@@ -1,0 +1,50 @@
+{
+  "pitagorica": {
+    "1": "A, J, S",
+    "2": "B, K, T",
+    "3": "C, L, U",
+    "4": "D, M, V",
+    "5": "E, N, W",
+    "6": "F, O, X",
+    "7": "G, P, Y",
+    "8": "H, Q, Z",
+    "9": "I, R"
+  },
+  "cabalistica": {
+    "1": "A, I, Q, J, Y",
+    "2": "B, K, R",
+    "3": "C, G, L, S",
+    "4": "D, M, T",
+    "5": "E, H, N",
+    "6": "U, V, W, X, Ç",
+    "7": "O, Z",
+    "8": "F, P"
+  },
+  "acentos_cabalistica_ptbr": [
+    {
+      "acento": "Acento agudo (á, é, í, ó, ú)",
+      "efeito": "+2 ao valor da letra",
+      "exemplo": "Ex.: á (1+2 = 3)"
+    },
+    {
+      "acento": "Til (ã, õ)",
+      "efeito": "+3 ao valor da letra",
+      "exemplo": "Ex.: ã (1+3 = 4)"
+    },
+    {
+      "acento": "Acento circunflexo (â, ê, ô)",
+      "efeito": "+7 ao valor da letra",
+      "exemplo": "Ex.: ê (5+7 = 12 → 3)"
+    },
+    {
+      "acento": "Crase (à)",
+      "efeito": "×2 no valor da letra",
+      "exemplo": "Ex.: à (1×2 = 2)"
+    },
+    {
+      "acento": "Trema / apóstrofo / cedilha",
+      "efeito": "Regra específica por linha (Ç = 6 na tabela padrão)",
+      "exemplo": "Redução final teosófica preservando 11 e 22"
+    }
+  ]
+}
