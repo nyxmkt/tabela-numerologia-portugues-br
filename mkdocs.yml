@@ -1,0 +1,10 @@
+site_name: "Tabelas de Numerologia PT-BR (Pitagórica e Cabalística)"
+site_description: "Referência aberta em `CSV` e `JSON` com os valores de A a Z e modificadores de acentos do português (`á, ã, ê, ç`) nas tabelas Pitagórica (1–9) e Cabalística (1–8)."
+site_url: https://tabela-numerologia-portugues-br.readthedocs.io/en/latest/
+repo_url: https://github.com/nyxmkt/tabela-numerologia-portugues-br
+theme:
+  name: readthedocs
+nav:
+  - Referência e Dados Abertos: index.md
+exclude_docs: |
+  /index.html
